@@ -1,33 +1,7 @@
 {
   "schema": 1,
-  "updated": "2026-11-08",
+  "updated": "2026-11-30",
   "wallpapers": [
-    {
-      "id": "champagne_horizon",
-      "type": "image",
-      "screens": [
-        "cluster",
-        "passenger"
-      ],
-      "file": "wallpapers/champagne_horizon.jpg",
-      "preview": "previews/champagne_horizon.jpg",
-      "bytes": 35131,
-      "width": 1920,
-      "height": 720,
-      "sha256": "7c3c63da0d6db863922925266346dd0daeebf02f18beeabe1f5d2c08c4ac5c18",
-      "name": {
-        "en": "Champagne Horizon",
-        "ar": "أفق الشمبانيا",
-        "fa": "افق شامپاینی",
-        "ku": "ئاسۆی شامپاینی",
-        "fr": "Horizon champagne",
-        "ru": "Горизонт шампань",
-        "tr": "Şampanya ufku",
-        "de": "Champagner-Horizont",
-        "it": "Orizzonte champagne",
-        "ro": "Orizont șampanie"
-      }
-    },
     {
       "id": "gold_orb",
       "type": "image",
@@ -78,32 +52,6 @@
         "de": "Windkanal",
         "it": "Galleria del vento",
         "ro": "Tunel aerodinamic"
-      }
-    },
-    {
-      "id": "carbon_pinstripe",
-      "type": "image",
-      "screens": [
-        "cluster",
-        "passenger"
-      ],
-      "file": "wallpapers/carbon_pinstripe.jpg",
-      "preview": "previews/carbon_pinstripe.jpg",
-      "bytes": 114626,
-      "width": 1920,
-      "height": 720,
-      "sha256": "6a09194a40b42d0c2d859543408606dc3309f7589249a407e96b19725f37ba6b",
-      "name": {
-        "en": "Carbon Pinstripe",
-        "ar": "كربون بخط ذهبي",
-        "fa": "کربن خط‌دار",
-        "ku": "کاربۆنی هێڵدار",
-        "fr": "Carbone filet doré",
-        "ru": "Карбон с полосой",
-        "tr": "Karbon çizgili",
-        "de": "Carbon-Nadelstreifen",
-        "it": "Carbonio gessato",
-        "ro": "Carbon cu dungă"
       }
     },
     {
