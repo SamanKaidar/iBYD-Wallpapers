@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "wallpapers": [
     {
       "id": "gold_orb",
@@ -572,6 +572,240 @@
         "de": "Aero-Strömung CFD",
         "it": "Flusso aerodinamico CFD",
         "ro": "Flux aerodinamic CFD"
+      }
+    },
+    {
+      "id": "liquid_mercury",
+      "type": "image",
+      "screens": [
+        "cluster",
+        "passenger"
+      ],
+      "file": "wallpapers/liquid_mercury.jpg",
+      "preview": "previews/liquid_mercury.jpg",
+      "bytes": 128415,
+      "width": 1920,
+      "height": 720,
+      "sha256": "347d370f25a589a223c8605887e3768ae5a2a900ab180dd237572c8ec3e84f07",
+      "name": {
+        "en": "Liquid Mercury",
+        "ar": "الزئبق السائل",
+        "fa": "جیوه مایع",
+        "ku": "جیوەی شل",
+        "fr": "Mercure liquide",
+        "ru": "Жидкая ртуть",
+        "tr": "Sıvı Cıva",
+        "de": "Flüssiges Quecksilber",
+        "it": "Mercurio liquido",
+        "ro": "Mercur lichid"
+      }
+    },
+    {
+      "id": "emerald_jade",
+      "type": "image",
+      "screens": [
+        "cluster",
+        "passenger"
+      ],
+      "file": "wallpapers/emerald_jade.jpg",
+      "preview": "previews/emerald_jade.jpg",
+      "bytes": 221468,
+      "width": 1920,
+      "height": 720,
+      "sha256": "6a9ee93bfd1b9e9ccf4976e1cdd997f665abb4776e8c53abbd5c7e80cfac1366",
+      "name": {
+        "en": "Emerald Jade",
+        "ar": "اليشم الزمردي",
+        "fa": "یشم زمردی",
+        "ku": "یەشمی زموردی",
+        "fr": "Jade émeraude",
+        "ru": "Изумрудный нефрит",
+        "tr": "Zümrüt Yeşim",
+        "de": "Smaragdjade",
+        "it": "Giada smeraldo",
+        "ro": "Jad smarald"
+      }
+    },
+    {
+      "id": "blade_energy",
+      "type": "image",
+      "screens": [
+        "cluster",
+        "passenger"
+      ],
+      "file": "wallpapers/blade_energy.jpg",
+      "preview": "previews/blade_energy.jpg",
+      "bytes": 202877,
+      "width": 1920,
+      "height": 720,
+      "sha256": "a30a5d67e827f5c33fc7e1d2d28b3afe2ef7cae90677865809727ca5d66715da",
+      "name": {
+        "en": "Blade Energy",
+        "ar": "طاقة الشفرة",
+        "fa": "انرژی تیغه‌ای",
+        "ku": "وزەی بلەید",
+        "fr": "Énergie Blade",
+        "ru": "Энергия лезвия",
+        "tr": "Blade Enerjisi",
+        "de": "Blade-Energie",
+        "it": "Energia Blade",
+        "ro": "Energie Blade"
+      }
+    },
+    {
+      "id": "crimson_telemetry",
+      "type": "image",
+      "screens": [
+        "cluster",
+        "passenger"
+      ],
+      "file": "wallpapers/crimson_telemetry.jpg",
+      "preview": "previews/crimson_telemetry.jpg",
+      "bytes": 277420,
+      "width": 1920,
+      "height": 720,
+      "sha256": "58a73d8537018d5bbd617f2e08a5893abc42d3c3d473315630170dd394b475db",
+      "name": {
+        "en": "Crimson Telemetry",
+        "ar": "قياس قرمزي",
+        "fa": "تله‌متری زرشکی",
+        "ku": "پێوانەی سووری قرمزی",
+        "fr": "Télémétrie cramoisie",
+        "ru": "Алая телеметрия",
+        "tr": "Kızıl Telemetri",
+        "de": "Karmin-Telemetrie",
+        "it": "Telemetria cremisi",
+        "ro": "Telemetrie purpurie"
+      }
+    },
+    {
+      "id": "frost_prism",
+      "type": "image",
+      "screens": [
+        "cluster",
+        "passenger"
+      ],
+      "file": "wallpapers/frost_prism.jpg",
+      "preview": "previews/frost_prism.jpg",
+      "bytes": 151293,
+      "width": 1920,
+      "height": 720,
+      "sha256": "977cd6fac0a105cfd0ebbcb55b6a992cfa538303a29f6c681e053b47d889cebd",
+      "name": {
+        "en": "Frost Prism",
+        "ar": "منشور الصقيع",
+        "fa": "منشور یخی",
+        "ku": "پریزمەی سەهۆڵ",
+        "fr": "Prisme givré",
+        "ru": "Ледяная призма",
+        "tr": "Buz Prizması",
+        "de": "Frostprisma",
+        "it": "Prisma di ghiaccio",
+        "ro": "Prismă de gheață"
+      }
+    },
+    {
+      "id": "desert_dune",
+      "type": "image",
+      "screens": [
+        "cluster",
+        "passenger"
+      ],
+      "file": "wallpapers/desert_dune.jpg",
+      "preview": "previews/desert_dune.jpg",
+      "bytes": 152019,
+      "width": 1920,
+      "height": 720,
+      "sha256": "c86fbebfeb91a2f0a50ce828ea6d18ca5a15bad94e8dd57219e659d5ca16e994",
+      "name": {
+        "en": "Desert Dune",
+        "ar": "كثبان الصحراء",
+        "fa": "تپه‌های کویری",
+        "ku": "تەپۆڵکەی لمین",
+        "fr": "Dune du désert",
+        "ru": "Пустынная дюна",
+        "tr": "Çöl Kumulu",
+        "de": "Wüstendüne",
+        "it": "Duna del deserto",
+        "ro": "Dună de deșert"
+      }
+    },
+    {
+      "id": "quantum_halo",
+      "type": "image",
+      "screens": [
+        "cluster",
+        "passenger"
+      ],
+      "file": "wallpapers/quantum_halo.jpg",
+      "preview": "previews/quantum_halo.jpg",
+      "bytes": 205272,
+      "width": 1920,
+      "height": 720,
+      "sha256": "70237bb2eb42a0f325c0d28a262de98224c1068e448a71bd3a1e28ddf5fb7d21",
+      "name": {
+        "en": "Quantum Halo",
+        "ar": "الهالة الكمية",
+        "fa": "هاله کوانتومی",
+        "ku": "هالەی کوانتەم",
+        "fr": "Halo quantique",
+        "ru": "Квантовое гало",
+        "tr": "Kuantum Halesi",
+        "de": "Quanten-Halo",
+        "it": "Alone quantistico",
+        "ro": "Halou cuantic"
+      }
+    },
+    {
+      "id": "bioluminescent_deep",
+      "type": "image",
+      "screens": [
+        "cluster",
+        "passenger"
+      ],
+      "file": "wallpapers/bioluminescent_deep.jpg",
+      "preview": "previews/bioluminescent_deep.jpg",
+      "bytes": 256953,
+      "width": 1920,
+      "height": 720,
+      "sha256": "34ad9b4359081f31b923580ed0b6d73a6ab1563c188edb96d6f8b4412785e446",
+      "name": {
+        "en": "Bioluminescent Deep",
+        "ar": "الأعماق المضيئة",
+        "fa": "اعماق درخشان",
+        "ku": "قووڵایی درەوشاوە",
+        "fr": "Abysses bioluminescents",
+        "ru": "Биолюминесцентная глубина",
+        "tr": "Biyolüminesans Derinlik",
+        "de": "Biolumineszente Tiefe",
+        "it": "Abissi bioluminescenti",
+        "ro": "Adâncuri bioluminiscente"
+      }
+    },
+    {
+      "id": "solar_eclipse",
+      "type": "image",
+      "screens": [
+        "cluster",
+        "passenger"
+      ],
+      "file": "wallpapers/solar_eclipse.jpg",
+      "preview": "previews/solar_eclipse.jpg",
+      "bytes": 131445,
+      "width": 1920,
+      "height": 720,
+      "sha256": "d82f8127eb00a2cccf2536a158d86252f817236a80016789898475afa66b766c",
+      "name": {
+        "en": "Solar Eclipse",
+        "ar": "كسوف الشمس",
+        "fa": "خورشیدگرفتگی",
+        "ku": "خۆرگیران",
+        "fr": "Éclipse solaire",
+        "ru": "Солнечное затмение",
+        "tr": "Güneş Tutulması",
+        "de": "Sonnenfinsternis",
+        "it": "Eclissi solare",
+        "ro": "Eclipsă solară"
       }
     }
   ]
